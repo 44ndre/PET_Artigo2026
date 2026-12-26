@@ -1,0 +1,5 @@
+"hipotese","n","falso_samara","falso_lula","verdadeiro_samara","verdadeiro_lula","odds_ratio","ic95_inf","ic95_sup","p_fisher","p_holm"
+"Nao-Lula: esquerda e destino Lula",28,9,12,0,7,Inf,0.799998386047705,Inf,0.0621313469139556,0.248525387655822
+"Nao-Lula: direita e destino Lula",28,5,13,4,6,0.58876440928762,0.085946917397193,4.11583420720469,0.677470355731225,1
+"Nao-Lula: esquerda de Lula e destino Lula",28,0,3,9,16,0,0,5.16653636824679,0.53021978021978,1
+"Nao-Lula: proximidade a Lula e destino Lula",28,9,17,0,2,Inf,0.0873826903440535,Inf,1,1

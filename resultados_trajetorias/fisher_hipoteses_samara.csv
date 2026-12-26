@@ -1,0 +1,5 @@
+"hipotese","n","falso_samara","falso_lula","verdadeiro_samara","verdadeiro_lula","odds_ratio","ic95_inf","ic95_sup","p_fisher","p_holm"
+"Samara: deslocamento esquerda e migracao a Lula",15,8,6,0,1,Inf,0.0293037152971539,Inf,0.466666666666667,1
+"Samara: deslocamento direita e migracao a Lula",15,5,3,3,4,2.10383959343514,0.189322287223303,27.6093922000743,0.619269619269619,1
+"Samara: a esquerda de Lula e migracao",15,0,1,8,6,0,0,34.1253656698309,0.466666666666667,1
+"Samara: proximidade a Lula e migracao",15,8,7,0,0,0,0,Inf,1,1

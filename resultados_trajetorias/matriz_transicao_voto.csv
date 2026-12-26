@@ -1,0 +1,15 @@
+"voto1","voto2","n","percentual_origem"
+"Indeciso","Indeciso",1,7.69230769230769
+"Indeciso","Lula",9,69.2307692307692
+"Indeciso","Nulo/Branco/Abstencao",1,7.69230769230769
+"Indeciso","Outros",1,7.69230769230769
+"Indeciso","Samara",1,7.69230769230769
+"Lula","Lula",34,97.1428571428571
+"Lula","Nulo/Branco/Abstencao",1,2.85714285714286
+"Nulo/Branco/Abstencao","Indeciso",2,40
+"Nulo/Branco/Abstencao","Lula",2,40
+"Nulo/Branco/Abstencao","Nulo/Branco/Abstencao",1,20
+"Outros","Lula",1,100
+"Samara","Lula",7,41.1764705882353
+"Samara","Outros",2,11.7647058823529
+"Samara","Samara",8,47.0588235294118

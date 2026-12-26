@@ -1,0 +1,369 @@
+Trajetorias
+# A tibble: 14 × 2
+   trajetoria                                         n
+   <chr>                                          <int>
+ 1 Lula -> Lula                                      34
+ 2 Indeciso -> Lula                                   9
+ 3 Samara -> Samara                                   8
+ 4 Samara -> Lula                                     7
+ 5 Nulo/Branco/Abstencao -> Indeciso                  2
+ 6 Nulo/Branco/Abstencao -> Lula                      2
+ 7 Samara -> Outros                                   2
+ 8 Indeciso -> Indeciso                               1
+ 9 Indeciso -> Nulo/Branco/Abstencao                  1
+10 Indeciso -> Outros                                 1
+11 Indeciso -> Samara                                 1
+12 Lula -> Nulo/Branco/Abstencao                      1
+13 Nulo/Branco/Abstencao -> Nulo/Branco/Abstencao     1
+14 Outros -> Lula                                     1
+Amostra de testes globais
+N = 58 ; grupos: Lula -> Lula, Indeciso -> Lula, Samara -> Samara, Samara -> Lula
+renda
+  variavel  n k estatistica_H gl          p  epsilon2
+1    renda 55 4      10.06866  3 0.01799141 0.1386012
+Comparacoes: renda
+ variavel           grupo1           grupo2 n1 n2   media1   media2 diferenca_medias
+    renda Indeciso -> Lula     Lula -> Lula  9 33 3.777778 3.696970       0.08080808
+    renda Indeciso -> Lula   Samara -> Lula  9  6 3.777778 1.833333       1.94444444
+    renda Indeciso -> Lula Samara -> Samara  9  7 3.777778 2.428571       1.34920635
+    renda     Lula -> Lula   Samara -> Lula 33  6 3.696970 1.833333       1.86363636
+    renda     Lula -> Lula Samara -> Samara 33  7 3.696970 2.428571       1.26839827
+    renda   Samara -> Lula Samara -> Samara  6  7 1.833333 2.428571      -0.59523810
+     U rank_biserial     p_bruto     p_holm
+ 154.0    0.03703704 0.875756741 0.87575674
+  44.0    0.62962963 0.047061092 0.23530546
+  45.5    0.44444444 0.141998536 0.42599561
+ 166.5    0.68181818 0.007835907 0.04701544
+ 169.0    0.46320346 0.053519527 0.23530546
+  13.0   -0.38095238 0.261915149 0.52383030
+ideologia1
+    variavel  n k estatistica_H gl           p  epsilon2
+1 ideologia1 58 4      14.90464  3 0.001899982 0.2204563
+Comparacoes: ideologia1
+   variavel           grupo1           grupo2 n1 n2    media1    media2 diferenca_medias
+ ideologia1 Indeciso -> Lula     Lula -> Lula  9 34 2.3333333 1.3235294       1.00980392
+ ideologia1 Indeciso -> Lula   Samara -> Lula  9  7 2.3333333 0.2857143       2.04761905
+ ideologia1 Indeciso -> Lula Samara -> Samara  9  8 2.3333333 0.2500000       2.08333333
+ ideologia1     Lula -> Lula   Samara -> Lula 34  7 1.3235294 0.2857143       1.03781513
+ ideologia1     Lula -> Lula Samara -> Samara 34  8 1.3235294 0.2500000       1.07352941
+ ideologia1   Samara -> Lula Samara -> Samara  7  8 0.2857143 0.2500000       0.03571429
+     U rank_biserial     p_bruto     p_holm
+ 216.5     0.4150327 0.051735220 0.13271176
+  57.5     0.8253968 0.005218772 0.02609386
+  65.0     0.8055556 0.003505682 0.02103409
+ 174.5     0.4663866 0.044237254 0.13271176
+ 204.0     0.5000000 0.020768234 0.08307293
+  31.5     0.1250000 0.619016180 0.61901618
+ideologia2
+    variavel  n k estatistica_H gl          p   epsilon2
+1 ideologia2 58 4      6.431089  3 0.09242017 0.06353868
+Comparacoes: ideologia2
+   variavel           grupo1           grupo2 n1 n2   media1   media2 diferenca_medias
+ ideologia2 Indeciso -> Lula     Lula -> Lula  9 34 2.000000 1.264706        0.7352941
+ ideologia2 Indeciso -> Lula   Samara -> Lula  9  7 2.000000 2.000000        0.0000000
+ ideologia2 Indeciso -> Lula Samara -> Samara  9  8 2.000000 0.625000        1.3750000
+ ideologia2     Lula -> Lula   Samara -> Lula 34  7 1.264706 2.000000       -0.7352941
+ ideologia2     Lula -> Lula Samara -> Samara 34  8 1.264706 0.625000        0.6397059
+ ideologia2   Samara -> Lula Samara -> Samara  7  8 2.000000 0.625000        1.3750000
+     U rank_biserial    p_bruto    p_holm
+ 207.5    0.35620915 0.09178597 0.4589299
+  41.5    0.31746032 0.30183346 0.9055004
+  59.5    0.65277778 0.02226840 0.1336104
+ 125.5    0.05462185 0.82721998 0.9158021
+ 186.5    0.37132353 0.09212034 0.4589299
+  34.5    0.23214286 0.45790106 0.9158021
+lula2
+  variavel  n k estatistica_H gl         p   epsilon2
+1    lula2 58 4      5.591882  3 0.1332452 0.04799781
+Comparacoes: lula2
+ variavel           grupo1           grupo2 n1 n2   media1   media2 diferenca_medias
+    lula2 Indeciso -> Lula     Lula -> Lula  9 34 5.000000 4.588235        0.4117647
+    lula2 Indeciso -> Lula   Samara -> Lula  9  7 5.000000 4.857143        0.1428571
+    lula2 Indeciso -> Lula Samara -> Samara  9  8 5.000000 5.875000       -0.8750000
+    lula2     Lula -> Lula   Samara -> Lula 34  7 4.588235 4.857143       -0.2689076
+    lula2     Lula -> Lula Samara -> Samara 34  8 4.588235 5.875000       -1.2867647
+    lula2   Samara -> Lula Samara -> Samara  7  8 4.857143 5.875000       -1.0178571
+     U rank_biserial   p_bruto    p_holm
+ 180.0     0.1764706 0.4132385 1.0000000
+  34.5     0.0952381 0.7790544 1.0000000
+  21.0    -0.4166667 0.1458379 0.5923245
+ 106.0    -0.1092437 0.6541978 1.0000000
+  69.5    -0.4889706 0.0296227 0.1777362
+  14.5    -0.4821429 0.1184649 0.5923245
+delta_ideologia
+         variavel  n k estatistica_H gl          p   epsilon2
+1 delta_ideologia 58 4      7.167098  3 0.06675827 0.07716848
+Comparacoes: delta_ideologia
+        variavel           grupo1           grupo2 n1 n2      media1      media2
+ delta_ideologia Indeciso -> Lula     Lula -> Lula  9 34 -0.33333333 -0.05882353
+ delta_ideologia Indeciso -> Lula   Samara -> Lula  9  7 -0.33333333  1.71428571
+ delta_ideologia Indeciso -> Lula Samara -> Samara  9  8 -0.33333333  0.37500000
+ delta_ideologia     Lula -> Lula   Samara -> Lula 34  7 -0.05882353  1.71428571
+ delta_ideologia     Lula -> Lula Samara -> Samara 34  8 -0.05882353  0.37500000
+ delta_ideologia   Samara -> Lula Samara -> Samara  7  8  1.71428571  0.37500000
+ diferenca_medias     U rank_biserial    p_bruto    p_holm
+       -0.2745098 133.0    -0.1307190 0.50112408 0.9871256
+       -2.0476190  15.5    -0.5079365 0.09080078 0.3632031
+       -0.7083333  20.5    -0.4305556 0.12124764 0.3637429
+       -1.7731092  68.5    -0.4243697 0.04445673 0.2667404
+       -0.4338235  89.0    -0.3455882 0.06850291 0.3425146
+        1.3392857  34.0     0.2142857 0.49356279 0.9871256
+distancia_lula
+        variavel  n k estatistica_H gl          p  epsilon2
+1 distancia_lula 58 4       10.0403  3 0.01822665 0.1303759
+Comparacoes: distancia_lula
+       variavel           grupo1           grupo2 n1 n2   media1   media2
+ distancia_lula Indeciso -> Lula     Lula -> Lula  9 34 3.000000 3.323529
+ distancia_lula Indeciso -> Lula   Samara -> Lula  9  7 3.000000 2.857143
+ distancia_lula Indeciso -> Lula Samara -> Samara  9  8 3.000000 5.250000
+ distancia_lula     Lula -> Lula   Samara -> Lula 34  7 3.323529 2.857143
+ distancia_lula     Lula -> Lula Samara -> Samara 34  8 3.323529 5.250000
+ distancia_lula   Samara -> Lula Samara -> Samara  7  8 2.857143 5.250000
+ diferenca_medias     U rank_biserial     p_bruto     p_holm
+       -0.3235294 137.5   -0.10130719 0.645628903 1.00000000
+        0.1428571  26.5   -0.15873016 0.624782591 1.00000000
+       -2.2500000   9.0   -0.75000000 0.007901328 0.03950664
+        0.4663866 108.0   -0.09243697 0.708933600 1.00000000
+       -1.9264706  48.0   -0.64705882 0.004292008 0.02575205
+       -2.3928571   7.5   -0.73214286 0.015797788 0.06319115
+distancia_absoluta
+            variavel  n k estatistica_H gl          p  epsilon2
+1 distancia_absoluta 58 4      10.67366  3 0.01362796 0.1421049
+Comparacoes: distancia_absoluta
+           variavel           grupo1           grupo2 n1 n2   media1   media2
+ distancia_absoluta Indeciso -> Lula     Lula -> Lula  9 34 3.000000 3.323529
+ distancia_absoluta Indeciso -> Lula   Samara -> Lula  9  7 3.000000 3.714286
+ distancia_absoluta Indeciso -> Lula Samara -> Samara  9  8 3.000000 5.250000
+ distancia_absoluta     Lula -> Lula   Samara -> Lula 34  7 3.323529 3.714286
+ distancia_absoluta     Lula -> Lula Samara -> Samara 34  8 3.323529 5.250000
+ distancia_absoluta   Samara -> Lula Samara -> Samara  7  8 3.714286 5.250000
+ diferenca_medias     U rank_biserial     p_bruto     p_holm
+       -0.3235294 137.5    -0.1013072 0.645628903 0.90211997
+       -0.7142857  21.5    -0.3174603 0.300706657 0.90211997
+       -2.2500000   9.0    -0.7500000 0.007901328 0.03950664
+       -0.3907563  91.5    -0.2310924 0.336491842 0.90211997
+       -1.9264706  48.0    -0.6470588 0.004292008 0.02575205
+       -1.5357143   8.0    -0.7142857 0.018497642 0.07399057
+Auxilio PAPFE
+                  
+                   Nao recebe Recebe
+  Indeciso -> Lula          8      1
+  Lula -> Lula             32      2
+  Samara -> Lula            5      2
+  Samara -> Samara          7      1
+  variavel  n     chi2 gl p_assintotico p_monte_carlo     B menor_esperado cramers_v
+1  auxilio 58 3.283103  3     0.3500013     0.3054847 20000      0.7241379 0.2379185
+Tipo de escola no ensino medio
+                  
+                   Outra/mista Publica exclusiva
+  Indeciso -> Lula           6                 3
+  Lula -> Lula              17                17
+  Samara -> Lula             4                 3
+  Samara -> Samara           2                 6
+  variavel  n     chi2 gl p_assintotico p_monte_carlo     B menor_esperado cramers_v
+1   escola 58 3.142857  3     0.3701195     0.4091295 20000            3.5 0.2327814
+Movimento ideologico (esquerda/estavel/direita)
+                  
+                   Direita Esquerda Estavel
+  Indeciso -> Lula       2        4       3
+  Lula -> Lula           4        6      24
+  Samara -> Lula         4        1       2
+  Samara -> Samara       3        0       5
+   variavel  n     chi2 gl p_assintotico p_monte_carlo     B menor_esperado cramers_v
+1 movimento 58 13.92057  6    0.03053617    0.02854857 20000       1.327586 0.3464172
+Distancia categorica a Lula
+                  
+                   Proximo de Lula (+/-1) Respondente a direita de Lula (2+)
+  Indeciso -> Lula                      1                                  0
+  Lula -> Lula                          2                                  0
+  Samara -> Lula                        0                                  1
+  Samara -> Samara                      0                                  0
+                  
+                   Respondente a esquerda de Lula (2+)
+  Indeciso -> Lula                                   8
+  Lula -> Lula                                      32
+  Samara -> Lula                                     6
+  Samara -> Samara                                   8
+             variavel  n     chi2 gl p_assintotico p_monte_carlo     B menor_esperado
+1 distancia_categoria 58 8.811218  6     0.1844767     0.2277386 20000      0.1206897
+  cramers_v
+1 0.2756062
+Partido preferido na segunda onda
+                  
+                   NAO NÃO OUTROS PSOL PT UP
+  Indeciso -> Lula   1   4      2    1  0  1
+  Lula -> Lula       2   3      7   15  7  0
+  Samara -> Lula     0   1      1    3  1  1
+  Samara -> Samara   1   1      2    0  0  4
+       variavel  n     chi2 gl p_assintotico p_monte_carlo     B menor_esperado
+1 partido_grupo 58 31.97717 15   0.006484376   0.005549723 20000      0.4827586
+  cramers_v
+1  0.428692
+Partido representa ideias na primeira onda
+                  
+                   Não Sim. Qual? | outro_detalhe: Partido Comunista Brasileiro
+  Indeciso -> Lula   9                                                        0
+  Lula -> Lula      11                                                        0
+  Samara -> Lula     3                                                        1
+  Samara -> Samara   4                                                        0
+                  
+                   Sim. Qual? | outro_detalhe: Partido dos Trabalhadores
+  Indeciso -> Lula                                                     0
+  Lula -> Lula                                                         1
+  Samara -> Lula                                                       0
+  Samara -> Samara                                                     0
+                  
+                   Sim. Qual? | outro_detalhe: pcbr Sim. Qual? | outro_detalhe: PCBR
+  Indeciso -> Lula                                0                                0
+  Lula -> Lula                                    1                                2
+  Samara -> Lula                                  0                                0
+  Samara -> Samara                                0                                0
+                  
+                   Sim. Qual? | outro_detalhe: Pcbr e up e de menor forma o pstu e mes-psol
+  Indeciso -> Lula                                                                        0
+  Lula -> Lula                                                                            0
+  Samara -> Lula                                                                          0
+  Samara -> Samara                                                                        1
+                  
+                   Sim. Qual? | outro_detalhe: PCdoB Sim. Qual? | outro_detalhe: PCR
+  Indeciso -> Lula                                 0                               0
+  Lula -> Lula                                     1                               0
+  Samara -> Lula                                   0                               0
+  Samara -> Samara                                 0                               1
+                  
+                   Sim. Qual? | outro_detalhe: psol Sim. Qual? | outro_detalhe: Psol
+  Indeciso -> Lula                                0                                0
+  Lula -> Lula                                    1                                2
+  Samara -> Lula                                  0                                0
+  Samara -> Samara                                0                                0
+                  
+                   Sim. Qual? | outro_detalhe: PSOL
+  Indeciso -> Lula                                0
+  Lula -> Lula                                   10
+  Samara -> Lula                                  0
+  Samara -> Samara                                0
+                  
+                   Sim. Qual? | outro_detalhe: PSOl / UP
+  Indeciso -> Lula                                     0
+  Lula -> Lula                                         0
+  Samara -> Lula                                       0
+  Samara -> Samara                                     1
+                  
+                   Sim. Qual? | outro_detalhe: Psol, majoritariamente.
+  Indeciso -> Lula                                                   0
+  Lula -> Lula                                                       1
+  Samara -> Lula                                                     0
+  Samara -> Samara                                                   0
+                  
+                   Sim. Qual? | outro_detalhe: PSOL, PCBR
+  Indeciso -> Lula                                      0
+  Lula -> Lula                                          1
+  Samara -> Lula                                        0
+  Samara -> Samara                                      0
+                  
+                   Sim. Qual? | outro_detalhe: PSOL, porem nao em todos os aspectos
+  Indeciso -> Lula                                                                0
+  Lula -> Lula                                                                    1
+  Samara -> Lula                                                                  0
+  Samara -> Samara                                                                0
+                  
+                   Sim. Qual? | outro_detalhe: PT
+  Indeciso -> Lula                              0
+  Lula -> Lula                                  2
+  Samara -> Lula                                0
+  Samara -> Samara                              0
+                  
+                   Sim. Qual? | outro_detalhe: unidade popular
+  Indeciso -> Lula                                           0
+  Lula -> Lula                                               0
+  Samara -> Lula                                             1
+  Samara -> Samara                                           0
+                  
+                   Sim. Qual? | outro_detalhe: Unidade Popular
+  Indeciso -> Lula                                           0
+  Lula -> Lula                                               0
+  Samara -> Lula                                             1
+  Samara -> Samara                                           0
+                  
+                   Sim. Qual? | outro_detalhe: Unidade Popular pelo Socialismo(UP)
+  Indeciso -> Lula                                                               0
+  Lula -> Lula                                                                   0
+  Samara -> Lula                                                                 0
+  Samara -> Samara                                                               1
+                  
+                   Sim. Qual? | outro_detalhe: UP
+  Indeciso -> Lula                              0
+  Lula -> Lula                                  0
+  Samara -> Lula                                1
+  Samara -> Samara                              0
+             variavel  n     chi2 gl p_assintotico p_monte_carlo     B menor_esperado
+1 partido_representa1 58 77.41457 57    0.03730295    0.03074846 20000      0.1206897
+  cramers_v
+1 0.6670167
+Subamostra Samara
+N = 15 ; destino Lula = 7 ; destino Samara = 8
+Samara: deslocamento esquerda e migracao a Lula
+                                         hipotese  n falso_samara falso_lula
+1 Samara: deslocamento esquerda e migracao a Lula 15            8          6
+  verdadeiro_samara verdadeiro_lula odds_ratio   ic95_inf ic95_sup  p_fisher
+1                 0               1        Inf 0.02930372      Inf 0.4666667
+Samara: deslocamento direita e migracao a Lula
+                                        hipotese  n falso_samara falso_lula
+1 Samara: deslocamento direita e migracao a Lula 15            5          3
+  verdadeiro_samara verdadeiro_lula odds_ratio  ic95_inf ic95_sup  p_fisher
+1                 3               4    2.10384 0.1893223 27.60939 0.6192696
+Samara: a esquerda de Lula e migracao
+                               hipotese  n falso_samara falso_lula verdadeiro_samara
+1 Samara: a esquerda de Lula e migracao 15            0          1                 8
+  verdadeiro_lula odds_ratio ic95_inf ic95_sup  p_fisher
+1               6          0        0 34.12537 0.4666667
+Samara: proximidade a Lula e migracao
+                               hipotese  n falso_samara falso_lula verdadeiro_samara
+1 Samara: proximidade a Lula e migracao 15            8          7                 0
+  verdadeiro_lula odds_ratio ic95_inf ic95_sup p_fisher
+1               0          0        0      Inf        1
+Nao-Lula: esquerda e destino Lula
+                           hipotese  n falso_samara falso_lula verdadeiro_samara
+1 Nao-Lula: esquerda e destino Lula 28            9         12                 0
+  verdadeiro_lula odds_ratio  ic95_inf ic95_sup   p_fisher
+1               7        Inf 0.7999984      Inf 0.06213135
+Nao-Lula: direita e destino Lula
+                          hipotese  n falso_samara falso_lula verdadeiro_samara
+1 Nao-Lula: direita e destino Lula 28            5         13                 4
+  verdadeiro_lula odds_ratio   ic95_inf ic95_sup  p_fisher
+1               6  0.5887644 0.08594692 4.115834 0.6774704
+Nao-Lula: esquerda de Lula e destino Lula
+                                   hipotese  n falso_samara falso_lula verdadeiro_samara
+1 Nao-Lula: esquerda de Lula e destino Lula 28            0          3                 9
+  verdadeiro_lula odds_ratio ic95_inf ic95_sup  p_fisher
+1              16          0        0 5.166536 0.5302198
+Nao-Lula: proximidade a Lula e destino Lula
+                                     hipotese  n falso_samara falso_lula
+1 Nao-Lula: proximidade a Lula e destino Lula 28            9         17
+  verdadeiro_samara verdadeiro_lula odds_ratio   ic95_inf ic95_sup p_fisher
+1                 0               2        Inf 0.08738269      Inf        1
+Comparacoes focais Samara
+         variavel n_lula n_samara media_lula media_samara diferenca_medias    W
+1      ideologia1      7        8  0.2857143     0.250000       0.03571429 31.5
+2      ideologia2      7        8  2.0000000     0.625000       1.37500000 34.5
+3           lula2      7        8  4.8571429     5.875000      -1.01785714 14.5
+4 delta_ideologia      7        8  1.7142857     0.375000       1.33928571 34.0
+5  distancia_lula      7        8  2.8571429     5.250000      -2.39285714  7.5
+6           renda      6        7  1.8333333     2.428571      -0.59523810 13.0
+     p_bruto     p_holm
+1 0.61901618 1.00000000
+2 0.45790106 1.00000000
+3 0.11846489 0.59232447
+4 0.49356279 1.00000000
+5 0.01579779 0.09478673
+6 0.26191515 1.00000000
+Observacoes metodologicas
+Analise de respondentes pareados; nao e amostra representativa.
+Kruskal-Wallis testa diferencas de distribuicao; Mann-Whitney compara postos.
+Pares corrigidos por Holm dentro de cada variavel; testes globais sao exploratorios.
+Hipoteses focais Fisher corrigidas por Holm em cada familia.
+P de Monte Carlo para tabelas esparsas (semente 2026; B=20000).
+Partido preferido da segunda onda nao e longitudinalmente comparavel com a pergunta binaria da primeira.
+Distancia de Lula e voto final sao medidos simultaneamente: nao inferir causalidade.
+Grupos pequenos e empates nas escalas limitam a potencia dos testes.
+Nao existe comparacao Lula -> Samara se nao houver casos pareados nessa trajetoria.

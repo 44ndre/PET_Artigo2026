@@ -1,0 +1,15 @@
+"trajetoria","n"
+"Lula -> Lula",34
+"Indeciso -> Lula",9
+"Samara -> Samara",8
+"Samara -> Lula",7
+"Nulo/Branco/Abstencao -> Indeciso",2
+"Nulo/Branco/Abstencao -> Lula",2
+"Samara -> Outros",2
+"Indeciso -> Indeciso",1
+"Indeciso -> Nulo/Branco/Abstencao",1
+"Indeciso -> Outros",1
+"Indeciso -> Samara",1
+"Lula -> Nulo/Branco/Abstencao",1
+"Nulo/Branco/Abstencao -> Nulo/Branco/Abstencao",1
+"Outros -> Lula",1
